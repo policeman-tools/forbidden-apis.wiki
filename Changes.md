@@ -2,6 +2,29 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.1 (released 2020-09-23) #
+
+**New features:**
+  * Add Java 15 support by upgrading to ASM 9.0. This includes updated signatures files
+    and build system changes.
+  * Add signatures for `commons-io-unsafe-2.8.0`
+  * Add support for the `maven.compiler.release` and `maven.compiler.testRelease` properties
+    which can be used to since Java 9 to provide the `--release` argument for the Java compiler.
+    The release version is being used over the target version if it was
+    defined, otherwise the target version is being used. This allows forbiddenapis to
+    work out-of-box with recent Maven projects ([pull #167](../pull/167)), thanks to Jochen Schalanda.
+  * Add better reporting if ASM fails to parse a class with an unspecified RuntimeException
+    ([issue #173](../issues/173), [pull #174](../pull/174)), thanks to Vladimir Sitnikov.
+  * Move some initialization steps (especially reflection) to Plugin's static initialization
+    ([pull #166](../pull/166)).
+
+**Bug fixes:**
+  * Fix one issue with Maven Central POM download fails due to https requirements
+    ([pull #171](../pull/171)), thanks to mkmaier.
+
+**Maintenance:**
+  * Upgrade to ASM 9.0 for Java 15 and Java 16-ea compatibility
+
 # Version 3.0.1 (released 2020-06-03) #
 
 **Bug fixes:**
@@ -28,7 +51,6 @@ The new version also supports Java 14.
   * Removal of all deprecated task settings/properties ([pull #161](../pull/161)).
 
 **New features:**
-
   * Add Java 14 support by upgrading to ASM 8.0. This includes updated signatures files
     and build system changes.
   * Add support for lazy tasks API / task configuration avoidance. Starting with
@@ -72,7 +94,6 @@ release, Java 7 can then be used to run the build with recommended minimum versi
 # Version 2.7 (released 2019-10-12) #
 
 **New features:**
-
   * Add Java 12 and 13 support by upgrading to ASM 7.2. This includes updated signatures files
     and build system changes (shipped documentation is currently missing reference to
     Java 12 and 13, sorry).
