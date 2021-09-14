@@ -2,6 +2,23 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.2 (released 2021-09-15) #
+
+**New features:**
+  * Add Java 16 and 17 support by upgrading to ASM 9.2. This includes updated signatures files
+    and build system changes (thanks also to Stephan202 and bwarwell).
+  * Add signatures for `commons-io-unsafe-2.9.0`, `commons-io-unsafe-2.10.0`, `commons-io-unsafe-2.11.0`
+
+**Bug fixes:**
+  * Fix wrong signature: `DateTimeFormatterBuilder#toFormatter()` is using default locale bug
+    ([pull #182](../pull/182)).
+  * Fix false positives in JDK-17 with `RandomSupport` ([issue #177](../issues/177),
+    [pull #178](../pull/178)), thanks to yrodiere.
+
+**Maintenance:**
+  * Upgrade to ASM 9.2 for Java 16 and Java 17 compatibility
+    ([pull #180](../pull/180)), thanks to Stephan202 and bmarwell.
+
 # Version 3.1 (released 2020-09-23) #
 
 **New features:**
