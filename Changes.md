@@ -2,6 +2,25 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.3 (released 2022-03-26) #
+
+**New features / improvements:**
+  * Add Java 18 support by including updated signatures files and build system changes.
+  * Add wildcard method signatures ([pull #188](../pull/188)), thanks to Mike Drob. This allows to add method
+    signatures like `Class#method(**)` which matches all methods with that name. This is often helpful with many
+    overloads where all should be forbidden.
+  * Don't enforce annotations to be available on classpath. Due to Java Language Specification, at runtime
+    all annotations (also runtime ones) are optional. So we do not enforce their availability
+    ([pull #194](../pull/194)).
+  * Improve Gradle build avoidance by ignoring ABI-compatible changes ([pull #186](../pull/186)), thanks to Mark Vieira.
+  * Add new signatures for historic and actual Java versions ([issue #184](../issues/184), [issue #185](../issues/185), [pull #195](../pull/195)),
+    thanks to Marcono1234. This may break builds because new violations with `jdk-unsafe` could be detected in scanned code.
+
+**Bug fixes:**
+  * Fix Gradle 7.0 configuration cache issues ([issue #179](../issues/179)), thanks to Jochen Schalanda.
+  * Fix Gradle 7.4 `@SkipWhenEmpty` warning by adding missing `@IgnoreEmptyDirectories` annotation ([issue #189](../issues/189),
+    [pull #193](../pull/193)), thanks to Andriy Redko and Rene Groeschke.
+
 # Version 3.2 (released 2021-09-15) #
 
 **New features:**
