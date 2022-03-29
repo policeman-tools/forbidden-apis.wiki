@@ -51,7 +51,7 @@ Alternatively, if you have the `forbiddenapis.jar` in your `~/.ant/lib` folder, 
 </project>
 ```
 
-If your project is using [Apache Ivy](http://ant.apache.org/ivy/) (recommended), you can define a cachepath for Ivy and download it automatically from Maven Central:
+If your project is using [Apache Ivy](https://ant.apache.org/ivy/) (recommended), you can define a cachepath for Ivy and download it automatically from Maven Central:
 
 ```xml
 <project xmlns:ivy="antlib:org.apache.ivy.ant" xmlns:fa="antlib:de.thetaphi.forbiddenapis">
