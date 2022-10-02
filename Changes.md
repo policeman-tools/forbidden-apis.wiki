@@ -2,6 +2,17 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.4 (released 2022-10-02) #
+
+**New features / improvements:**
+  * Add Java 19 support by including updated signatures files and build system changes ([issue #204](../issues/204),
+    [pull #205](../pull/205)), thanks to Daniel Heinrich.
+  * Add DEBUG level logging and report classpath and JDK type to allow debugging of classpath/JDK related problems
+    ([issue #202](../issues/202), [pull #206](../pull/206)), thanks to Hakanai.
+
+**Maintenance:**
+  * Upgrade to ASM 9.4 for Java 19 and Java 20 bytecode compatibility.
+
 # Version 3.3 (released 2022-03-26) #
 
 **New features / improvements:**
