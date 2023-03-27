@@ -2,6 +2,26 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.5 (released 2023-03-27) #
+
+**New features / improvements:**
+  * Add Java 20 support by including updated signatures files and build system changes ([pull #224](../pull/224)).
+  * Add `HttpResponse.BodyHandlers.ofFile(Path)` to banned method lists (buggy) ([issue #214](../issues/214)),
+    thanks to Dawid Weiss.
+  * If `failOnMissingClasses` is disabled only log a summary of classes with WARN level ([issue #207](../issues/207),
+    [pull #210](../pull/210)).
+  * Improve Gradle plugin startup time by compiling Groovy code at forbiddenapis build time instead
+    of at runtime ([pull #221](../pull/221)).
+
+**Bug fixes:**
+  * Second try to fix Gradle 7.0 configuration cache issues ([issue #179](../issues/179)) by compiling Groovy code
+    at forbiddenapis build time instead of at runtime ([pull #221](../pull/221)).
+  * Fix Signatures URLs added to any task are actually applied to all tasks bug ([issue #203](../issues/203),
+    [pull #209](../pull/209)).
+
+**Maintenance:**
+  * Upgrade to ASM 9.5 for Java 20 and Java 21 bytecode compatibility ([pull #224](../pull/224)).
+
 # Version 3.4 (released 2022-10-02) #
 
 **New features / improvements:**

@@ -3,8 +3,8 @@
 _(since version 1.1)_ You can call the forbidden API checker from the command line:
 
 ```
-$ java -jar forbiddenapis-3.4.jar
-usage: java -jar forbiddenapis-3.4.jar [options]
+$ java -jar forbiddenapis-3.5.jar
+usage: java -jar forbiddenapis-3.5.jar [options]
 Scans a set of class files for forbidden API usage.
     --allowmissingclasses                don't fail if a referenced class
                                          is missing on classpath
