@@ -2,6 +2,15 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.5.1 (released 2023-03-30) #
+
+**Bug fixes / enhancement:**
+  * Provide option to enabled DEBUG level logging when using the CLI ([issue #226](../issues/226),
+    [pull #227](../pull/227)), thanks to the Elasticsearch and Opensearch teams for reporting the issue.
+    This works around the problem that `failOnMissingClasses=false` no longer reports all missing classes,
+    so Elasticsearch/Opensearch build scripts can no longer check third party JARs with missing dependencies.
+    By enabling debug logging, the old CLI output can be re-enabled.
+
 # Version 3.5 (released 2023-03-27) #
 
 **New features / improvements:**
