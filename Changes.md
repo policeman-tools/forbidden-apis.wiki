@@ -4,8 +4,10 @@ This page lists all changes since the first released version.
 
 # Version 3.5.1 (released 2023-03-30) #
 
+This version is a bugfix release. Upgrading is only needed if you are affected by [issue #226](../issues/226).
+
 **Bug fixes / enhancement:**
-  * Provide option to enabled DEBUG level logging when using the CLI ([issue #226](../issues/226),
+  * Provide option to enable DEBUG level logging when using the CLI ([issue #226](../issues/226),
     [pull #227](../pull/227)), thanks to the Elasticsearch and Opensearch teams for reporting the issue.
     This works around the problem that `failOnMissingClasses=false` no longer reports all missing classes,
     so Elasticsearch/Opensearch build scripts can no longer check third party JARs with missing dependencies.
