@@ -10,7 +10,7 @@ Installation can be done from your build.gradle file using the Gradle plugin DSL
 
 ```gradle
 plugins {
-  id 'de.thetaphi.forbiddenapis' version '3.5.1'
+  id 'de.thetaphi.forbiddenapis' version '3.6'
 }
 ```
 
@@ -22,7 +22,7 @@ buildscript {
     mavenCentral()
   }
   dependencies {
-    classpath 'de.thetaphi:forbiddenapis:3.5.1'
+    classpath 'de.thetaphi:forbiddenapis:3.6'
   }
 }
 

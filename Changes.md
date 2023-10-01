@@ -2,6 +2,26 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.6 (released 2023-10-01) #
+
+**Breaking changes:**
+  * The forbiddenapis Maven plugin now requires Maven 3.1.0 as minimum version.
+
+**New features / improvements:**
+  * Use new Maven Resolver framework by upgrading to Maven 3.1.0 minimum version. We now compile
+    against Maven API 3.1.0 and Aether 0.9.0.M2 ([issue #223](../issues/223), [pull #230](../pull/230) as initial impl,
+    and some followup commits to align versions), thanks to Konrad Windszus.
+  * Add Java 21 support by including updated signatures files and build system changes.
+  * Remove `HttpResponse.BodyHandlers.ofFile(Path)` from banned methods list
+    starting with Java 21 ([issue #225](../issues/225)).
+  * Added support for commons-io 2.12.0 and ([pull #232](../pull/232)), thanks to Jan Høydahl.
+  * Added support for commons-io 2.14.0 ([pull #235](../pull/235)).
+  * Clarify documentation of Maven configuration parameter "includes" and "excludes"
+    ([issue #228](../issues/228), [pull #229](../pull/229)), thanks to Konrad Windszus.
+
+**Maintenance:**
+  * Upgrade to ASM 9.6 for Java 21 and Java 22 bytecode compatibility.
+
 # Version 3.5.1 (released 2023-03-30) #
 
 This version is a bugfix release. Upgrading is only needed if you are affected by [issue #226](../issues/226).
