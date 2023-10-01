@@ -14,7 +14,7 @@ This page lists all changes since the first released version.
   * Add Java 21 support by including updated signatures files and build system changes.
   * Remove `HttpResponse.BodyHandlers.ofFile(Path)` from banned methods list
     starting with Java 21 ([issue #225](../issues/225)).
-  * Added support for commons-io 2.12.0 and ([pull #232](../pull/232)), thanks to Jan Høydahl.
+  * Added support for commons-io 2.12.0 and 2.13.0 ([pull #232](../pull/232)), thanks to Jan Høydahl.
   * Added support for commons-io 2.14.0 ([pull #235](../pull/235)).
   * Clarify documentation of Maven configuration parameter "includes" and "excludes"
     ([issue #228](../issues/228), [pull #229](../pull/229)), thanks to Konrad Windszus.
