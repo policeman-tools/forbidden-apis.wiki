@@ -65,8 +65,10 @@ The detailed documentation (based on nightly snapshots) can be found here: https
 
 ### Suppression of generated classes
 
-You can suppress generated classes by using an annotation. 
-Those usually have one of the three following annotations:
+You can suppress generated classes by using an annotation. Unfortunately this only works, if those classes
+are annotated with at least a `CLASS` or `RUNTIME` annotation. `SOURCE` annotations do *not* work.
+
+Those usually have one of those annotations:
 
 ```xml
 <build>
@@ -76,14 +78,13 @@ Those usually have one of the three following annotations:
       <artifactId>forbiddenapis</artifactId>
       <configuration>
         <suppressAnnotations>
-          <!-- Java <= 8 -->
-          <suppressAnnotation>javax.processing.Generated</suppressAnnotation>
-          <!-- Java 9+ via javax.annotation-pi -->
-          <suppressAnnotation>javax.annotation.processing.Generated</suppressAnnotation>
           <!-- immutables.org -->
           <suppressAnnotation>org.immutables.value.Generated</suppressAnnotation>
           <!-- Project Lombok -->
           <suppressAnnotation>api.lombok.Generated</suppressAnnotation>
+          <!-- The following ones do not work (source only): -->
+          <!--<suppressAnnotation>javax.processing.Generated</suppressAnnotation>-->
+          <!--<suppressAnnotation>javax.annotation.processing.Generated</suppressAnnotation>-->
         </suppressAnnotations>
       </configuration>
     </plugin>
