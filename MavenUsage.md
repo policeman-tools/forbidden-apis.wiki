@@ -24,6 +24,16 @@ To use the forbidden API checker in Maven, use the following template to include
           don't fail, just do nothing:
         -->
         <failOnUnsupportedJava>false</failOnUnsupportedJava>
+        <!--
+          If a class is missing while parsing signatures files, all methods
+          and fields from this class are silently ignored. This is useful
+          in multi-module Maven projects where only some modules have the
+          dependency to which the signature file(s) apply.
+          
+          This settings prints no warning at all, so verify the signatures
+          at least once with full dependencies.
+        -->
+        <ignoreSignaturesOfMissingClasses>true</ignoreSignaturesOfMissingClasses>
         <bundledSignatures>
           <!--
             This will automatically choose the right
