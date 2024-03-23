@@ -2,6 +2,22 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.7 (released 2024-03-24) #
+
+**New features / improvements:**
+  * Add Java 22 support by including updated signatures files and build system changes.
+  * Added support for commons-io 2.15.0 and 2.15.1 ([pull #244](../pull/244)), thanks to Jan Høydahl.
+  * Fix deprecations in Gradle 8.7 to add compatibility for Gradle 9.x ([issue #245](../issues/245),
+    [pull #247](../pull/247)), thanks to Sebastian Davids and Dawid Weiss.
+
+**Bug fixes:**
+  * For static method calls and field accesses do not look into superclasses. This fixes static method
+    hiding produces false positives when original method is forbidden ([issue #237](../issues/237),
+    [pull #238](../pull/238)), thanks to Hoss Man.
+
+**Maintenance:**
+  * Upgrade to ASM 9.7 for Java 22 and Java 23 bytecode compatibility.
+
 # Version 3.6 (released 2023-10-01) #
 
 **Breaking changes:**

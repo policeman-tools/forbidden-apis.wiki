@@ -68,7 +68,7 @@ If your project is using [Apache Ivy](https://ant.apache.org/ivy/) (recommended)
   </path>
 
   <target name="-init">
-    <ivy:cachepath organisation="de.thetaphi" module="forbiddenapis" revision="3.6"
+    <ivy:cachepath organisation="de.thetaphi" module="forbiddenapis" revision="3.7"
       inline="true" pathid="forbiddenapis.classpath"/>
     <taskdef uri="antlib:de.thetaphi.forbiddenapis" classpathref="forbiddenapis.classpath"/>
   </target>
