@@ -17,6 +17,7 @@ This page lists all changes since the first released version.
 
 **Maintenance:**
   * Upgrade to ASM 9.7 for Java 22 and Java 23 bytecode compatibility.
+  * Switch links in Maven POM file to `https`.
 
 # Version 3.6 (released 2023-10-01) #
 
