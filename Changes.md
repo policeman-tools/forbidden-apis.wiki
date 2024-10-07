@@ -2,6 +2,16 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.8 (released 2024-10-07) #
+
+**New features / improvements:**
+  * Add Java 23 support by including updated signatures files and build system changes.
+  * Added support for commons-io 2.16.0 and 2.16.1 ([pull #249](../pull/249), [pull #250](../pull/250)), thanks to Jan Høydahl and mariemat.
+  * Added support for commons-io 2.17.0.
+
+**Maintenance:**
+  * Upgrade to ASM 9.7.1 for Java 23 and Java 24 bytecode compatibility.
+
 # Version 3.7 (released 2024-03-24) #
 
 **New features / improvements:**
