@@ -17,7 +17,7 @@ To use the forbidden API checker in Maven, use the following template to include
     <plugin>
       <groupId>de.thetaphi</groupId>
       <artifactId>forbiddenapis</artifactId>
-      <version>3.8</version>
+      <version>3.9</version>
       <configuration>
         <!--
           if the used Java version is too new,

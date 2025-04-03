@@ -2,6 +2,21 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.9 (released 2025-04-03) #
+
+**New features / improvements:**
+  * Allow to set severity per signature (incubating feature). This feature allows to override
+    the severity for individual signatures so they do not fail build and just log warnings or
+    will be completely silenced. This is useful to disable certain bundled signatures
+    (pulls [#253](../pull/253) and [#262](../pull/262); solves issues [#219](../issues/219) and [#252](../issues/252)), thanks to Konrad Windszus.
+  * Print CLI parse error message to let user know what is missing ([pull #258](../pull/258)), thanks to Max Rydahl Andersen.
+  * Support ZIP/JAR file to be scanned in CLI ([pull #259](../pull/259)), thanks to Max Rydahl Andersen.
+  * Add Java 24 support by including updated signatures files and build system changes ([issue #261](../issues/261)), thanks to Boris Petrov.
+  * Added support for commons-io 2.18.0 ([issue #260](../issues/260)), thanks to Konrad Windszus.
+
+**Maintenance:**
+  * Upgrade to ASM 9.8 for Java 24 and Java 25 bytecode compatibility ([issue #261](../issues/261)), thanks to Boris Petrov.
+
 # Version 3.8 (released 2024-10-07) #
 
 **New features / improvements:**
