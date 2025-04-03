@@ -67,7 +67,8 @@ Scans a set of class files for forbidden API usage.
  -V,--version                                 print product version and
                                               exit
 Exit codes: 0 = SUCCESS, 1 = forbidden API detected, 2 = invalid command
-line, 3 = unsupported JDK version, 4 = other error (I/O,...)```
+line, 3 = unsupported JDK version, 4 = other error (I/O,...)
+```
 
 The command line parameters match those of the [Ant Task](AntUsage).
 
