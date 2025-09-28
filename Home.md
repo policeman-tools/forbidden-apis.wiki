@@ -6,12 +6,20 @@ It checks Java byte code against a list of "forbidden" API signatures.
 [![Build Status](https://jenkins.thetaphi.de/job/Forbidden-APIs/badge/icon)](https://jenkins.thetaphi.de/job/Forbidden-APIs/)
 
 ## A new Tool for the Policeman ##
-I started to hack a tool as a custom [Apache Ant](https://ant.apache.org/) task using [ASM](https://asm.ow2.org/) (Lightweight Java Bytecode Manipulation Framework). The idea was to provide a list of methods signatures, field names and plain class names that should fail the build, once bytecode accesses it in any way. A first version of this task was published in as [Apache Lucene](https://lucene.apache.org/core/) issue [LUCENE-4199](https://issues.apache.org/jira/browse/LUCENE-4199), later improvements was to add support for fields ([LUCENE-4202](https://issues.apache.org/jira/browse/LUCENE-4202)) and a sophisticated signature expansion to also catch calls to subclasses of the given signatures ([LUCENE-4206](https://issues.apache.org/jira/browse/LUCENE-4206)).
+I started to hack a tool as a custom [Apache Ant](https://ant.apache.org/) task using [ASM](https://asm.ow2.org/) (Lightweight Java Bytecode Manipulation Framework).
+The idea was to provide a list of methods signatures, field names and plain class names that should fail the build, once bytecode accesses it in any way.
+A first version of this task was published in as [Apache Lucene](https://lucene.apache.org/core/) issue [LUCENE-4199](https://issues.apache.org/jira/browse/LUCENE-4199),
+later improvements was to add support for fields ([LUCENE-4202](https://issues.apache.org/jira/browse/LUCENE-4202)) and a sophisticated signature expansion to also catch
+calls to subclasses of the given signatures ([LUCENE-4206](https://issues.apache.org/jira/browse/LUCENE-4206)).
 
 ## About the Github project ##
-This project was started as a fork of the internal [Apache Ant](https://ant.apache.org/) Task. It additionally provides a [Apache Maven](https://maven.apache.org/) [Mojo](https://maven.apache.org/guides/introduction/introduction-to-plugins.html), that can check your application classes against forbidden signatures, too. For simple use-cases, a command line interface is available, too. In version 2.0 Gradle support was added.
+This project was started as a fork of the internal [Apache Ant](https://ant.apache.org/) Task. It additionally provides a [Apache Maven](https://maven.apache.org/)
+[Mojo](https://maven.apache.org/guides/introduction/introduction-to-plugins.html), that can check your application classes against forbidden signatures, too.
+For simple use-cases, a command line interface is available, too. In version 2.0 Gradle support was added.
 
-The Apache Ant task and the Apache Maven Mojo are available for download or use with Maven/Ivy through [Maven Central](https://repo1.maven.org/maven2/de/thetaphi/forbiddenapis/) and [Sonatype](https://oss.sonatype.org/content/repositories/releases/de/thetaphi/forbiddenapis/) repositories. The Gradle plugin is available through the [Gradle Plugin portal](https://plugins.gradle.org/plugin/de.thetaphi.forbiddenapis), but it's also hosted on Maven/Sonatype. Nightly snapshot builds are done by the [Policeman Jenkins Server](https://jenkins.thetaphi.de/job/Forbidden-APIs/) and can be downloaded from the [Sonatype Snapshot](https://oss.sonatype.org/content/repositories/snapshots/de/thetaphi/forbiddenapis/) repository.
+The Apache Ant task and the Apache Maven Mojo are available for download or use with Maven/Ivy through [Maven Central](https://repo1.maven.org/maven2/de/thetaphi/forbiddenapis/) repository.
+The Gradle plugin is available through the [Gradle Plugin portal](https://plugins.gradle.org/plugin/de.thetaphi.forbiddenapis),
+but it's also hosted on Maven. Nightly snapshot builds are done by the [Policeman Jenkins Server](https://jenkins.thetaphi.de/job/Forbidden-APIs/) and can be downloaded there.
 
 ## News ##
 **The current version is 3.9, released on 2025-04-03**. Changes for each released version are listed on the following page: [Changes](Changes)
