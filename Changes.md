@@ -12,9 +12,9 @@ This page lists all changes since the first released version.
     In case of downgrade of the signatures version, a warning is printed. This warning implicitely suggests to update forbiddenapis once a new version is available.
     Please do *not* open new issues about missing dependencies; the maintainer will *not* release new versions just because of missing signatures.
     Only open new issues if the new library / java version has new unsafe API signatures or build fails for other reasons like incompatible bytecode
-    (issue [#273](../issues/273) and [#274](../pull/274).
+    (issue [#273](../issues/273) and [#274](../pull/274)).
   * Add Java 25 support by including updated signatures files and build system changes ([pull #272](../pull/272)), thanks to Kaival Parikh.
-  * Added support for commons-io 2.19.0 and 2.20.0 ([issue #271](../issues/271) and pull #270](../pull/270)), thanks to Jan Høydahl and Dawid Weiss.
+  * Added support for commons-io 2.19.0 and 2.20.0 ([issue #271](../issues/271) and [pull #270](../pull/270)), thanks to Jan Høydahl and Dawid Weiss.
 
 **Maintenance:**
   * Upgrade to ASM 9.9 for full Java 25 and preview Java 26 bytecode compatibility.
