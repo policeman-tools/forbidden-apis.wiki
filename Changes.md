@@ -2,6 +2,23 @@ This page lists all changes since the first released version.
 
 [![Maven Central](https://img.shields.io/maven-central/v/de.thetaphi/forbiddenapis.svg)](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22de.thetaphi%22%20AND%20a%3A%22forbiddenapis%22)
 
+# Version 3.10 (released 2025-10-04) #
+
+**New features / improvements:**
+  * Automatically downgrade/fallback bundled signatures to next lower version if missing. With recent new releases of Java and `commons-io` versions,
+    it got harder and harder to keep track. As newer Java versions and `commons-io` releases mostly do not add *new* unsafe APIs,
+    forbiddenapis now automatically chooses the closest (lower) version as replacement for a versioned bundled signatures reference. The new
+    code is now also more relaxed with version comparison; if `commons-io-unsafe-2.19` is asked, it will automatically choose equivalent signatures of `commons-io-unsafe-2.19.0`.
+    In case of downgrade of the signatures version, a warning is printed. This warning implicitely suggests to update forbiddenapis once a new version is available.
+    Please do *not* open new issues about missing dependencies; the maintainer will *not* release new versions just because of missing signatures.
+    Only open new issues if the new library / java version has new unsafe API signatures or build fails for other reasons like incompatible bytecode
+    (issue [#273](../issues/273) and [#274](../pull/274).
+  * Add Java 25 support by including updated signatures files and build system changes ([pull #272](../pull/272)), thanks to Kaival Parikh.
+  * Added support for commons-io 2.19.0 and 2.20.0 ([issue #271](../issues/271) and pull #270](../pull/270)), thanks to Jan Høydahl and Dawid Weiss.
+
+**Maintenance:**
+  * Upgrade to ASM 9.9 for full Java 25 and preview Java 26 bytecode compatibility.
+
 # Version 3.9 (released 2025-04-03) #
 
 **New features / improvements:**
