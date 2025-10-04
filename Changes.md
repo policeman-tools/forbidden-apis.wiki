@@ -5,8 +5,8 @@ This page lists all changes since the first released version.
 # Version 3.10 (released 2025-10-04) #
 
 **New features / improvements:**
-  * Automatically downgrade/fallback bundled signatures to next lower version if missing. With recent new releases of Java and `commons-io` versions,
-    it got harder and harder to keep track. As newer Java versions and `commons-io` releases mostly do not add *new* unsafe APIs,
+  * Automatically downgrade/fallback bundled signatures to next lower version if missing. With recent new releases of Java and commons-io versions,
+    it got harder and harder to keep track. As newer Java versions and commons-io releases mostly do not add *new* unsafe APIs,
     forbiddenapis now automatically chooses the closest (lower) version as replacement for a versioned bundled signatures reference. The new
     code is now also more relaxed with version comparison; if `commons-io-unsafe-2.19` is asked, it will automatically choose equivalent signatures of `commons-io-unsafe-2.19.0`.
     In case of downgrade of the signatures version, a warning is printed. This warning implicitely suggests to update forbiddenapis once a new version is available.
