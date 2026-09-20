@@ -22,6 +22,13 @@ of signatures are supported:
     and a method name including method parameters: `java.lang.String#concat(java.lang.String)` --
     All method parameters need to use fully qualified class names!
     To refer to instance constructors, use the method name `<init>`, e.g. `java.lang.Integer#<init>(int)`.
+  * *Instantiation of a class:* In many cases, if you want to forbid instantiation of a class through
+    a specific constructor, it is enough to list the method name `<init>` (see above). The downside is that it
+    will also catch the super call explicitly or implicitly done from subclass constructors. To prevent any
+    instantiation of a specific class (and not its subclasses), you can use the classname followed by `::new`
+    as signature: `package.Class::new` – This will only trigger on the `NEW` bytecode and constructor references
+    instead of a direct method call to the constructor. Please keep in mind that it is not possible to
+    add arguments!
 
 The error message displayed when the signature matches can be given at the end of each
 signature line using "`@`" as separator:

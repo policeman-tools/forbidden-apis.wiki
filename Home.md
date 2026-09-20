@@ -22,7 +22,7 @@ The Gradle plugin is available through the [Gradle Plugin portal](https://plugin
 but it's also hosted on Maven. Nightly snapshot builds are done by the [Policeman Jenkins Server](https://jenkins.thetaphi.de/job/Forbidden-APIs/) and can be downloaded there.
 
 ## News ##
-**The current version is 3.10, released on 2025-10-04**. Changes for each released version are listed on the following page: [Changes](Changes)
+**The current version is 3.11, released on 2026-09-20**. Changes for each released version are listed on the following page: [Changes](Changes)
 
 ## Documentation ##
   * [Apache Ant Usage Instructions](AntUsage)
