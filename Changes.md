@@ -16,7 +16,8 @@ This page lists all changes since the first released version.
 signature triggers on the `NEW` bytecode, so it does not match super constructor calls from
 subclasses. Arguments cannot be given, as it matches any constructor of that exact class
 ([issue #279](https://github.com/policeman-tools/forbidden-apis/issues/279),
-[pull #285](https://github.com/policeman-tools/forbidden-apis/pull/285)), thanks to Patrick Doyle.
+[pull #285](https://github.com/policeman-tools/forbidden-apis/pull/285),
+[pull #287](https://github.com/policeman-tools/forbidden-apis/pull/287)), thanks to Patrick Doyle.
 - Class files with a major version newer than the bundled ASM release supports are now always
 downgraded before parsing, so scanning can proceed in most cases instead of failing early. A
 warning is logged once per run; parsing may still fail later if the class uses new bytecode
